@@ -1,7 +1,7 @@
 # RSGTA Progressbar Classic
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/RealitySucksRP/rsgta-progressbar-classic/main/docs/screenshots/preview-1.png"><img src="https://raw.githubusercontent.com/RealitySucksRP/rsgta-progressbar-classic/main/docs/screenshots/preview-1.png" alt="RSGTA Progressbar Classic cover preview" width="900"></a>
+  <a href="https://raw.githubusercontent.com/RealitySucksRP/rsgta-progressbar-classic/main/docs/screenshots/preview-1.png"><img src="docs/images/rs-release-cover.webp" alt="RSGTA Progressbar Classic cover preview" width="900"></a>
 </p>
 
 <p align="center">
